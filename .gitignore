@@ -1,0 +1,45 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Frontend (Vite / React / TypeScript)
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+dist-ssr/
+.vite/
+*.tsbuildinfo
+
+# Secrets & local env
+.env
+.env.local
+.env.*.local
+
+# Generated databases, embeddings, thumbnails & model weights
+data/*.db
+data/*.sqlite*
+data/*.npy
+data/*.npz
+data/*.pkl
+data/*.faiss
+data/thumbnails/
+data/thumbs/
+data/cache/
+data/photos/
+data/uploads/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
